@@ -1,0 +1,2 @@
+# ef
+Atatürkçü.Türkçü,Müslüman
